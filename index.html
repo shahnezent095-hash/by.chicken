@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Хрустящие крылышки by.chicken в Хасавюрте. Комбо, фирменные соусы, самовывоз и доставка. Заказ по телефону +7 (928) 527-86-86.">
+  <title>by.chicken — хрустящие крылышки в Хасавюрте | Доставка и самовывоз</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--orange:#ff5000;--black:#101010;--white:#fff;--muted:#a6a6a6;--line:#303030;--surface:#191919;--radius:22px;--content:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--black);color:var(--white);font-family:Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{color:inherit}.wrap{width:min(calc(100% - 40px),var(--content));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(16,16,16,.91);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}.topinner{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;font-size:25px;letter-spacing:-1.6px}.brand span{color:var(--orange)}.top-right{display:flex;align-items:center;gap:18px}.mode-switch{padding:4px;background:#242424;border:1px solid #363636;border-radius:999px;display:flex}.mode-switch button{border:0;background:transparent;color:#aaa;border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}.mode-switch button.active{background:var(--white);color:var(--black)}.phone-link{font-size:13px;font-weight:700;white-space:nowrap}.phone-link:hover{color:var(--orange)}
+    .hero{padding:27px 0 0}.banner{position:relative;overflow:hidden;border-radius:28px;min-height:clamp(360px,57vw,650px);background:#e94700;isolation:isolate}.banner:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.62),rgba(0,0,0,.12) 65%,transparent),linear-gradient(0deg,rgba(0,0,0,.36),transparent 40%)}.banner-copy{position:absolute;left:clamp(24px,6vw,76px);top:50%;transform:translateY(-50%);max-width:560px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#fff;background:rgba(16,16,16,.43);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 14px;font-size:12px;font-weight:700;letter-spacing:.04em}.eyebrow i{width:7px;height:7px;border-radius:50%;background:#fff;display:inline-block}.banner h1{font-size:clamp(48px,8.5vw,110px);line-height:.91;letter-spacing:-.085em;margin:19px 0 14px;font-weight:800}.banner h1 span{display:block;color:#fff}.banner-sub{font-size:clamp(15px,2vw,20px);font-weight:600;max-width:380px;margin:0;color:rgba(255,255,255,.9)}.banner-tag{position:absolute;right:26px;bottom:24px;background:var(--white);color:var(--black);border-radius:999px;padding:12px 17px;font-size:11px;font-weight:800;letter-spacing:.04em}
+    .offer{padding:36px 0 76px}.offer-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}.kicker{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.offer h2,.section-title{font-size:clamp(34px,5vw,58px);letter-spacing:-.065em;line-height:1;margin:8px 0 0;font-weight:800}.price{font-size:clamp(32px,5vw,54px);font-weight:800;letter-spacing:-.07em;white-space:nowrap}.offer-desc{font-size:15px;color:#b8b8b8;margin:0 0 22px}.detail-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.detail{border:1px solid var(--line);border-radius:17px;padding:18px 17px;min-height:119px;background:linear-gradient(145deg,#191919,#141414)}.detail strong{display:block;font-size:26px;line-height:1;margin-bottom:9px;letter-spacing:-.05em}.detail p{margin:0;font-size:13px;color:#b8b8b8;line-height:1.45}.gift-pill{display:inline-flex;align-items:center;gap:8px;background:var(--orange);border-radius:999px;color:#fff;padding:11px 15px;font-size:11px;font-weight:800;letter-spacing:.07em;margin-top:18px}.gift-pill svg{width:16px;height:16px}
+    .buy-row{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:24px;padding-top:21px;border-top:1px solid var(--line)}.buy-note{font-size:13px;color:#aaa}.counter{display:flex;align-items:center;gap:14px;background:#232323;border:1px solid #3a3a3a;border-radius:999px;padding:5px}.counter button{border:0;width:40px;height:40px;border-radius:50%;background:#303030;font-size:22px;cursor:pointer;transition:.2s}.counter button:last-child{background:var(--orange)}.counter button:hover{transform:scale(1.05)}.counter output{min-width:16px;text-align:center;font-size:15px;font-weight:800}
+    .info{padding:90px 0 120px}.info-grid{display:grid;grid-template-columns:1fr .85fr;gap:50px;align-items:center}.info .section-title{max-width:600px}.manifesto{color:#aaa;font-size:17px;line-height:1.75;margin:21px 0 0}.info-card{background:#1b1b1b;border:1px solid #303030;border-radius:24px;padding:25px}.info-line{display:grid;grid-template-columns:36px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #303030}.info-line:last-of-type{border-bottom:0}.info-icon{color:var(--orange);font-size:18px}.info-line small{display:block;color:#888;font-size:11px;margin-bottom:4px}.info-line strong{font-size:14px;font-weight:700}.info-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:19px}.action{display:flex;align-items:center;justify-content:center;gap:8px;background:#292929;border:1px solid #3c3c3c;border-radius:13px;padding:13px 10px;font-size:12px;font-weight:700;transition:.2s}.action:hover{border-color:var(--orange);color:var(--orange)}.action.primary{background:var(--orange);border-color:var(--orange);color:#fff}.action svg{width:16px;height:16px}.footer{border-top:1px solid #292929;padding:24px 0 104px;color:#777;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer .brand{color:#fff;font-size:18px}
+    .sticky-checkout{position:fixed;z-index:30;bottom:calc(68px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(calc(100% - 28px),620px);border:0;border-radius:17px;background:var(--orange);color:#fff;padding:0 7px 0 17px;min-height:62px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 9px 32px rgba(255,80,0,.26);cursor:pointer;transition:.2s}.sticky-checkout:hover{background:#ec4a00;transform:translateX(-50%) translateY(-2px)}.checkout-copy{text-align:left}.checkout-copy small{display:block;font-size:10px;opacity:.82;font-weight:600}.checkout-copy strong{font-size:15px}.checkout-total{background:#141414;border-radius:12px;padding:13px 17px;font-weight:800;font-size:13px}.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:29;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(18,18,18,.96);backdrop-filter:blur(18px);border-top:1px solid #2c2c2c;display:grid;grid-template-columns:repeat(4,1fr)}.nav-item{border:0;background:transparent;color:#999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:9px;font-weight:700;cursor:pointer;padding:4px}.nav-item svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8}.nav-item.active,.nav-item:hover{color:var(--orange)}.nav-badge{position:absolute;background:var(--orange);color:#fff;font-size:8px;border-radius:20px;padding:2px 5px;transform:translate(13px,-7px)}
+    .modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);padding:18px}.modal.open{display:flex}.sheet{width:min(100%,520px);max-height:calc(100dvh - 36px);overflow:auto;background:#1a1a1a;border:1px solid #353535;border-radius:24px;padding:24px;animation:rise .24s ease}.sheet-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:20px}.sheet h2{margin:0;font-size:25px;letter-spacing:-.05em}.sheet-sub{margin:6px 0 0;font-size:12px;color:#999}.close{border:0;border-radius:50%;background:#303030;width:34px;height:34px;font-size:19px;cursor:pointer}.form-grid{display:grid;gap:13px}.field label{display:block;color:#bbb;font-size:11px;font-weight:700;margin-bottom:7px}.field input,.field textarea{width:100%;border:1px solid #3a3a3a;background:#111;color:#fff;border-radius:12px;padding:13px 14px;outline:none;font-size:14px}.field input:focus,.field textarea:focus{border-color:var(--orange)}.field textarea{min-height:82px;resize:vertical}.field[hidden]{display:none}.fulfilment-note{font-size:12px;line-height:1.5;color:#bbb;background:#252525;border-radius:12px;padding:12px 13px}.fulfilment-note strong{color:#fff}.form-total{display:flex;justify-content:space-between;font-size:14px;font-weight:800;padding:16px 0;border-top:1px solid #333}.send-order{width:100%;border:0;border-radius:14px;padding:16px;background:var(--orange);color:white;font-weight:800;cursor:pointer}.send-order:hover{background:#ec4a00}.send-hint{margin:10px 2px 0;color:#999;font-size:10px;line-height:1.5}.toast{position:fixed;z-index:60;left:50%;bottom:calc(148px + env(safe-area-inset-bottom));transform:translate(-50%,10px);opacity:0;pointer-events:none;background:#fff;color:#111;padding:12px 16px;border-radius:12px;font-size:12px;font-weight:700;transition:.25s;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}@keyframes rise{from{transform:translateY(25px);opacity:.5}to{transform:none;opacity:1}}
+    @media(min-width:800px){.sticky-checkout{bottom:22px;left:auto;right:max(22px,calc((100vw - var(--content))/2));transform:none;width:320px}.sticky-checkout:hover{transform:translateY(-2px)}.bottom-nav{display:none}.footer{padding-bottom:28px}}
+    @media(max-width:700px){.wrap{width:min(calc(100% - 30px),var(--content))}.topinner{height:66px}.phone-link{display:none}.brand{font-size:23px}.mode-switch button{padding:9px 13px;font-size:11px}.hero{padding-top:12px}.banner{min-height:510px;border-radius:20px}.banner:after{background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,.05) 76%),linear-gradient(90deg,rgba(0,0,0,.2),transparent)}.banner-copy{top:auto;bottom:35px;left:22px;transform:none;max-width:340px}.banner h1{font-size:clamp(54px,14vw,80px);margin:15px 0 10px}.banner-sub{font-size:14px}.banner-tag{right:12px;top:12px;bottom:auto;padding:9px 12px;font-size:9px}.offer{padding:29px 0 54px}.offer-head{margin-bottom:20px}.offer h2{font-size:35px}.price{font-size:35px}.offer-desc{font-size:13px}.detail-grid{grid-template-columns:repeat(2,1fr);gap:8px}.detail{min-height:105px;padding:15px 14px}.detail strong{font-size:23px}.detail p{font-size:12px}.buy-row{margin-top:19px;padding-top:17px}.buy-note{max-width:160px;line-height:1.4;font-size:11px}.counter{gap:10px}.counter button{width:38px;height:38px}.section-title{font-size:39px}.info{padding:64px 0 82px}.info-grid{grid-template-columns:1fr;gap:28px}.info .section-title{font-size:37px}.manifesto{font-size:15px;margin-top:14px}.info-card{padding:18px}.info-actions{grid-template-columns:1fr 1fr}.action{font-size:10px}.footer-inner{display:block}.footer-inner>div+div{margin-top:11px}.sticky-checkout{bottom:calc(65px + env(safe-area-inset-bottom));min-height:57px}.checkout-total{padding:12px 13px}.footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))}}
+    @media(max-width:360px){.top-right{gap:8px}.mode-switch button{padding:8px 10px}.offer h2,.price{font-size:30px}.banner{min-height:460px}.detail{padding:13px 11px}.detail p{font-size:11px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topinner">
+      <a class="brand" href="#menu" aria-label="by.chicken — на главную">by<span>.</span>chicken</a>
+      <div class="top-right">
+        <div class="mode-switch" role="group" aria-label="Способ получения заказа">
+          <button type="button" class="active" data-mode="delivery" aria-pressed="true">Доставка</button>
+          <button type="button" data-mode="pickup" aria-pressed="false">Самовывоз</button>
+        </div>
+        <a class="phone-link" href="tel:+79285278686">+7 (928) 527-86-86</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" id="menu" aria-label="Комбо by.chicken">
+      <div class="banner">
+        <!-- Оригинальный баннер будет встроен без изменений, когда файл станет доступен. -->
+        <div class="banner-copy">
+          <span class="eyebrow"><i></i> Только в Хасавюрте</span>
+          <h1>Уникальное<br><span>комбо</span></h1>
+          <p class="banner-sub">Крылышки с характером. Вечер со вкусом.</p>
+        </div>
+        <span class="banner-tag">ХАСАВЮРТ · BY.CHICKEN</span>
+      </div>
+    </section>
+    <section class="offer wrap" aria-labelledby="combo-title">
+      <div class="offer-head"><div><div class="kicker">Главное предложение</div><h2 id="combo-title">Комбо by.chicken</h2></div><div class="price">1 499 ₽</div></div>
+      <p class="offer-desc">Всё, что нужно для вкусного вечера.</p>
+      <div class="detail-grid">
+        <article class="detail"><strong>25 шт.</strong><p>Куриных крылышек</p></article>
+        <article class="detail"><strong>500 г</strong><p>Картофеля по-деревенски</p></article>
+        <article class="detail"><strong>3 фирменных соуса</strong><p>Сырный, кисло-сладкий и спайси</p></article>
+        <article class="detail"><strong>Кола</strong><p>В подарок к комбо</p></article>
+      </div>
+      <div class="gift-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 7v14M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5C10 6 12 7 12 7Zm0 0h4.5a2.5 2.5 0 1 0-2.5-2.5C14 6 12 7 12 7Z"/></svg> КОЛА В ПОДАРОК</div>
+      <div class="buy-row">
+        <span class="buy-note">Добавьте комбо в корзину — итог пересчитается автоматически.</span>
+        <div class="counter" aria-label="Количество комбо">
+          <button type="button" id="minus" aria-label="Уменьшить количество">−</button><output id="count" aria-live="polite">0</output><button type="button" id="plus" aria-label="Добавить комбо">+</button>
+        </div>
+      </div>
+    </section>
+    <section class="info wrap" id="contacts" aria-labelledby="contacts-title">
+      <div class="info-grid">
+        <div><div class="kicker">Знакомьтесь, by.chicken</div><h2 class="section-title" id="contacts-title">Крылышки<br>с характером.</h2><p class="manifesto">3 фирменных соуса.<br>Ничего лишнего. Только вкус.</p></div>
+        <div class="info-card">
+          <div class="info-line"><span class="info-icon">⌖</span><div><small>Адрес</small><strong>г. Хасавюрт, ул. Датуева, 111</strong></div></div>
+          <div class="info-line"><span class="info-icon">◷</span><div><small>Режим работы</small><strong>Ежедневно с 11:00 до 00:00</strong></div></div>
+          <div class="info-line"><span class="info-icon">↗</span><div><small>Телефон для заказа</small><strong><a href="tel:+79285278686">+7 (928) 527-86-86</a></strong></div></div>
+          <div class="info-line"><span class="info-icon">◎</span><div><small>Instagram</small><strong>@by.chicken</strong></div></div>
+          <div class="info-actions">
+            <a class="action primary" href="tel:+79285278686"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1Z"/></svg>Позвонить и заказать</a>
+            <a class="action" href="https://www.instagram.com/by.chicken/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
+            <a class="action" style="grid-column:1/-1" href="https://maps.google.com/?q=г.+Хасавюрт,+ул.+Датуева,+111" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Построить маршрут</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="#menu">by<span>.</span>chicken</a><div style="margin-top:7px">Крылышки с характером.</div></div><div>© by.chicken · Хасавюрт<br>Условия доставки уточняются при оформлении.</div></div></footer>
+  <button class="sticky-checkout" id="checkout" type="button" aria-label="Оформить заказ">
+    <span class="checkout-copy"><small id="checkout-count">Корзина пуста</small><strong>Оформить заказ</strong></span><span class="checkout-total" id="checkout-total">0 ₽</span>
+  </button>
+  <nav class="bottom-nav" aria-label="Основная навигация">
+    <a class="nav-item active" href="#menu"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Меню</a>
+    <a class="nav-item" href="#cart" id="cart-nav"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span>Корзина <span id="nav-count"></span></span></a>
+    <a class="nav-item" href="#contacts"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Контакты</a>
+    <a class="nav-item" href="https://www.instagram.com/by.chicken/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
+  </nav>
+  <div class="modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+    <div class="sheet">
+      <div class="sheet-top"><div><h2 id="order-title">Оформление заказа</h2><p class="sheet-sub">Заполните данные — откроется сообщение для ресторана.</p></div><button class="close" id="close-modal" type="button" aria-label="Закрыть">×</button></div>
+      <form class="form-grid" id="order-form">
+        <div class="field"><label for="customer-name">Ваше имя</label><input id="customer-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required></div>
+        <div class="field"><label for="customer-phone">Контактный телефон</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div>
+        <div class="field"><label for="customer-address">Адрес доставки</label><input id="customer-address" name="address" autocomplete="street-address" placeholder="Улица, дом, квартира" required></div>
+        <div class="field"><label for="customer-comment">Комментарий к заказу</label><textarea id="customer-comment" name="comment" placeholder="Например, домофон или пожелания"></textarea></div>
+        <div class="fulfilment-note" id="fulfilment-note"></div>
+        <div class="form-total"><span id="order-qty">0 комбо</span><span id="order-total">0 ₽</span></div>
+        <button class="send-order" type="submit">Продолжить в WhatsApp</button>
+        <p class="send-hint">WhatsApp откроет подготовленный текст заказа. Заказ будет передан ресторану, когда вы нажмёте «Отправить» в приложении. Если WhatsApp недоступен, позвоните по номеру +7 (928) 527-86-86.</p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    (()=>{
+      const PRICE=1499, PHONE='79285278686', STORE='г. Хасавюрт, ул. Датуева, 111';
+      const $=s=>document.querySelector(s); const countOut=$('#count'); const modal=$('#order-modal');
+      let cart=Math.max(0,parseInt(localStorage.getItem('bychicken-cart')||'0',10)||0);
+      let mode=localStorage.getItem('bychicken-mode')==='pickup'?'pickup':'delivery';
+      const rub=n=>new Intl.NumberFormat('ru-RU').format(n)+' ₽';
+      function render(){
+        countOut.textContent=cart;
+        $('#checkout-total').textContent=rub(cart*PRICE);
+        $('#checkout-count').textContent=cart?`Комбо × ${cart}`:'Корзина пуста';
+        $('#nav-count').textContent=cart?`· ${cart}`:'';
+        $('#order-qty').textContent=`${cart} ${cart===1?'комбо':cart>1&&cart<5?'комбо':'комбо'}`;
+        $('#order-total').textContent=rub(cart*PRICE);
+        $('#customer-address').parentElement.hidden=mode!=='delivery';
+        $('#customer-address').required=mode==='delivery';
+        $('#fulfilment-note').innerHTML=mode==='pickup'?`Самовывоз из ресторана: <strong>${STORE}</strong>`:'Условия и стоимость доставки уточняются при оформлении.';
+        document.querySelectorAll('[data-mode]').forEach(b=>{const on=b.dataset.mode===mode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
+        localStorage.setItem('bychicken-cart',cart);localStorage.setItem('bychicken-mode',mode);
+      }
+      function showToast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>t.classList.remove('show'),2100)}
+      $('#plus').addEventListener('click',()=>{cart++;render()});$('#minus').addEventListener('click',()=>{if(cart){cart--;render()}else showToast('Добавьте комбо в корзину')});
+      document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;render()}));
+      function openOrder(){if(!cart){showToast('Сначала добавьте комбо в корзину');document.querySelector('#combo-title').scrollIntoView({behavior:'smooth',block:'center'});return}render();modal.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>$('#customer-name').focus(),80)}
+      function closeOrder(){modal.classList.remove('open');document.body.style.overflow=''}
+      $('#checkout').addEventListener('click',openOrder);$('#close-modal').addEventListener('click',closeOrder);modal.addEventListener('click',e=>{if(e.target===modal)closeOrder()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeOrder()});
+      $('#cart-nav').addEventListener('click',e=>{e.preventDefault();openOrder()});
+      $('#order-form').addEventListener('submit',e=>{
+        e.preventDefault();if(!cart)return;
+        const d=new FormData(e.currentTarget);const name=String(d.get('name')).trim();const phone=String(d.get('phone')).trim();const address=String(d.get('address')).trim();const comment=String(d.get('comment')).trim();
+        const rows=['Здравствуйте! Хочу оформить заказ by.chicken.','',`Имя: ${name}`,`Телефон: ${phone}`,`Получение: ${mode==='pickup'?'самовывоз':'доставка'}`];
+        if(mode==='pickup')rows.push(`Адрес ресторана: ${STORE}`);else rows.push(`Адрес доставки: ${address}`);
+        rows.push(`Комбо by.chicken: ${cart} × ${rub(PRICE)}`,`Итого за комбо: ${rub(cart*PRICE)}`);
+        if(mode==='delivery')rows.push('Условия доставки прошу уточнить.');
+        if(comment)rows.push(`Комментарий: ${comment}`);
+        const url=`https://wa.me/${PHONE}?text=${encodeURIComponent(rows.join('\n'))}`;
+        window.open(url,'_blank','noopener,noreferrer');
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>
